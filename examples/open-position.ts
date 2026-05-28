@@ -1,8 +1,7 @@
-import { createPerpsClient } from '../src/index.js';
+import { createPerpsClient, type PerpsClientConfig } from '../src/index.js';
 
-const perps = createPerpsClient({
-  baseUrl: process.env.PERPS_API_URL ?? 'https://perps-api-v1.fly.dev/v1',
-});
+const config: PerpsClientConfig = process.env.PERPS_API_URL ? { baseUrl: process.env.PERPS_API_URL } : {};
+const perps = createPerpsClient(config);
 
 const walletAddress = process.env.WALLET_ADDRESS;
 if (!walletAddress) {

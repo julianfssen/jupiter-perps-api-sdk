@@ -2,6 +2,14 @@
   "name": "jupiter-perps-api-sdk",
   "version": "0.1.0",
   "description": "V2 TypeScript client for the Jupiter Perpetuals API.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/julianfssen/jupiter-perps-api-sdk.git"
+  },
+  "homepage": "https://github.com/julianfssen/jupiter-perps-api-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/julianfssen/jupiter-perps-api-sdk/issues"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
